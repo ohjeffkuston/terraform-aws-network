@@ -1,0 +1,13 @@
+Terraform v1.8.0
+on darwin_arm64
+Formatting passed
+Success! The configuration is valid.
+
+layout.tftest.hcl... in progress
+  run "staging_layout"... pass
+  run "production_layout"... pass
+  run "reject_typo"... pass
+layout.tftest.hcl... tearing down
+layout.tftest.hcl... pass
+
+Success! 3 passed, 0 failed.
